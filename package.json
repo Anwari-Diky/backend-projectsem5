@@ -1,0 +1,22 @@
+{
+  "name": "spk-periferal-backend",
+  "version": "1.0.0",
+  "description": "Backend API for SPK Kelayakan Upgrade dan Perbaikan Perangkat Periferal Lab Komputer",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.3",
+    "multer": "^2.4.0",
+    "mysql2": "^3.12.0",
+    "nodemailer": "^10.6.3"
+  }
+}
